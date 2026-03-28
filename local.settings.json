@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage":      "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+
+    "FITBIT_CLIENT_ID":         "your_fitbit_client_id",
+    "FITBIT_CLIENT_SECRET":     "your_fitbit_client_secret",
+    "FITBIT_REFRESH_TOKEN":     "your_fitbit_refresh_token",
+
+    "CLAUDE_API_KEY":           "your_claude_api_key",
+
+    "OUTPUT_METHOD":            "email",
+
+    "SENDGRID_API_KEY":         "your_sendgrid_api_key",
+    "EMAIL_TO":                 "your@email.com",
+    "EMAIL_FROM":               "recap@yourdomain.com",
+
+    "WEBHOOK_URL":              "",
+    "SHEETS_WEBHOOK_URL":       ""
+  }
+}
